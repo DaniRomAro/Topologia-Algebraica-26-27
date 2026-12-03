@@ -17,7 +17,7 @@ Apunts per capítols
 - [Capítol 1](docs/Capitol1.pdf)
 - [Capítol 2](docs/Capitol2.pdf)
 - [Capítol 3](docs/Capitol3.pdf)
-- [Capítol 4](docs/Capitol4.pdf) (incomplet, abans del 10 ja estarà acabat i pujat)
+- [Capítol 4](docs/Capitol4.pdf) (incomplet, abans del 10 de desembre ja estarà acabat i pujat)
 
 
 ---
