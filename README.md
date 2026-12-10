@@ -17,7 +17,9 @@ Apunts per capítols
 - [Capítol 1](docs/Capitol1.pdf)
 - [Capítol 2](docs/Capitol2.pdf)
 - [Capítol 3](docs/Capitol3.pdf)
-- [Capítol 4](docs/Capitol4.pdf) (incomplet, abans del 10 de desembre ja estarà acabat i pujat)
+- [Capítol 4](docs/Capitol4.pdf)
+
+- [Apèndix A](docs/Apendix1.pdf)
 
 
 ---
@@ -38,3 +40,4 @@ Per si necessiteu saber que hem vist cada setmana perquè no hageu pogut vindre 
 - 12/11: Hem demostrat el teoremes de suport compacte acabant així la secció "Axiomes de dimensió i additivitat. Suport compacte" i hem vist tota la secció "Axioma d'homotopia" calculant els grups d'homologia dels convexos i donant les intuïcions darrere la prova de l'axioma d'homotopia.
 - 19/11: Hem acabat el capítol 2 vegent el teorema de Hurewicz.
 - 26/11: Vista la primera secció del capítol 3 i hem enunciat el lema de l'homomorfisme connectiu de la següent secció.
+- 03/12: Hem demostrat Mayer-Vietoris acabant el capítol 3 i hem vist els grups d'homologia de la circumferència.
