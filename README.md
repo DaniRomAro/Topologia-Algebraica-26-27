@@ -42,3 +42,4 @@ Per si necessiteu saber que hem vist cada setmana perquè no hageu pogut vindre 
 - 19/11: Hem acabat el capítol 2 vegent el teorema de Hurewicz.
 - 26/11: Vista la primera secció del capítol 3 i hem enunciat el lema de l'homomorfisme connectiu de la següent secció.
 - 03/12: Hem demostrat Mayer-Vietoris acabant el capítol 3 i hem vist els grups d'homologia de la circumferència.
+- 10/12: Hem calculat els grups d'homologia de les n-esferes, el tor i el huit.
