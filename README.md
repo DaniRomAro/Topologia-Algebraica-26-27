@@ -1,7 +1,7 @@
 >[!Important]
 >S'ha acabat el primer quatrimetre. Tornem el 4 de febrer!!
 
-Si voleu rebre una notificació quan tornem apunteu-vos al [qüestionari](#questionari-per-a-rebre-novetats) més endavall.
+Si voleu rebre una notificació quan tornem apunteu-vos al [qüestionari](#qüestionari-per-a-rebre-novetats) més endavall.
 
 
 # Seminari de Topologia Algebraica
