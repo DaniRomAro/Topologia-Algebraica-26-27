@@ -1,3 +1,8 @@
+<span style="color: red; font-size: 32px;">S'ha acabat el primer quatrimetre. Tornem el 4 de febrer!!</span>
+
+Si voleu rebre una notificació quan tornem apunteu-vos al [qüestionari](## Qüestionari per a rebre novetats) més endavall.
+
+
 # Seminari de Topologia Algebraica
 
 Benvinguts, ací trobareu la informació del seminari, els apunts i altres documents, així com l'enllaç al qüestionari per rebre qualsevol actualització i el diari dels continguts que anem vegent en cada classe.
@@ -43,3 +48,4 @@ Per si necessiteu saber que hem vist cada setmana perquè no hageu pogut vindre 
 - 26/11: Vista la primera secció del capítol 3 i hem enunciat el lema de l'homomorfisme connectiu de la següent secció.
 - 03/12: Hem demostrat Mayer-Vietoris acabant el capítol 3 i hem vist els grups d'homologia de la circumferència.
 - 10/12: Hem calculat els grups d'homologia de les n-esferes, el tor i el huit.
+- 17/12: Hem calculat els grups d'homologia del pla projectiu i presentat quins són el de les superfícies compactes, connexes i tancades.
